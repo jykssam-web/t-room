@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": "1.0.92",
-  "url": "https://github.com/jykssam-web/t-room/releases/download/v1.0.92/TRoom_1.0.92_setup.exe",
-  "size": 28416622,
-  "sha256": "004320c3baf5bfc81dfb21df027fd45b6aa8fac8c065aacef27bdcaa3c0920e5",
-  "notes": "학급관리 > 출결에서 「넣기」를 누르면 넣을 내용을 보여 주고 한 번 더 묻습니다."
+  "version": "1.0.93",
+  "url": "https://github.com/jykssam-web/t-room/releases/download/v1.0.93/TRoom_1.0.93_setup.exe",
+  "size": 28416467,
+  "sha256": "901f6e4c61b0f1babedc82a1e0513abc487b21e02a142685b178b191b9415411",
+  "notes": "학급관리 학생별·출결·월간출결에 비고가 보입니다. 학급관리 창을 넓혔고, 최근 출결에 앞날짜로 넣은 출결도 나옵니다."
 }
