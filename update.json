@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": "1.0.94",
-  "url": "https://github.com/jykssam-web/t-room/releases/download/v1.0.94/TRoom_1.0.94_setup.exe",
-  "size": 28416146,
-  "sha256": "58f184347b85ede677ed7dccc55b4951ed92ccd453494456aebf49ff4954114b",
-  "notes": "학급관리 > 출결: 최근 출결을 날짜 지정·달 선택으로 볼 수 있게 함"
+  "version": "1.0.95",
+  "url": "https://github.com/jykssam-web/t-room/releases/download/v1.0.95/TRoom_1.0.95_setup.exe",
+  "size": 28417413,
+  "sha256": "f1eccedf80a20e51a01ee0e139f639293ee14e4a0686a4b7756c04d300b5eac3",
+  "notes": "홈 출결 기록 창을 사유→날짜→학생→종류→교시 순서로 한 명씩 넣도록 바꿈(여러 명 넣을 때 한 명이 질병으로 들어가던 문제 고침)"
 }
